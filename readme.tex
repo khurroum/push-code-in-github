@@ -1,8 +1,20 @@
-\\for pushing any code to github
+\# Commands for pushing code to GitHub
 
+# Initialize a new Git repository in the current directory
 git init
+
+# Add all files in the current directory to the staging area
 git add .
-git commit -am "Initial commit"
-git remote add origin (repository URL)
-git push origin master
+
+# Create the first commit with all staged files
+git commit -m "Initial commit"
+
+# Add a remote repository named 'origin' with your GitHub repository URL
+git remote add origin https://github.com/khurroum/push-code-in-github.git
+
+# Rename the current branch to 'main' (-M forces the rename)
+git branch -M main
+
+# Push the commits to the main branch and set upstream tracking (-u)
+git push -u origin main
 
